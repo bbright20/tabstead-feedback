@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in Tabstead did not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Tabstead. Please do not paste sync tokens, passphrases or private tab URLs here. This page is public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tabstead version
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Spaces and tab groups, Saved layouts and history, Sync, Import and export, Quick switcher, Other]
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, steps to reproduce, sync setup (GitHub or self-hosted).
