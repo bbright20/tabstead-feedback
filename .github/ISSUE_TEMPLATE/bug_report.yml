@@ -21,6 +21,15 @@ body:
     id: browser
     attributes:
       label: Browser
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+  - type: input
+    id: sync
+    attributes:
+      label: Sync in use
+      description: Filled in automatically (off, GitHub or self-hosted server).
   - type: dropdown
     id: area
     attributes:

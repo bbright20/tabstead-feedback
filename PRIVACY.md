@@ -19,7 +19,7 @@ The sync token is kept in local extension storage on your computer, is never inc
 
 ## Reporting a bug
 
-"Report a bug / contact the developer" opens a GitHub issue form in a new tab, with your Tabstead version and browser name filled in. Nothing is sent unless you submit that form on GitHub, where it is then public. Please do not include tokens or private addresses.
+"Report a bug / contact the developer" opens a GitHub issue form in a new tab, with your Tabstead version, browser, operating system and kind of sync (off, GitHub or self-hosted) filled in. No tokens, addresses or tab data are included. Nothing is sent unless you submit that form on GitHub, where it is then public. Please do not include tokens or private addresses.
 
 ## Permissions
 
