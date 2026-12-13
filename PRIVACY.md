@@ -27,4 +27,4 @@ Tabstead asks Firefox for access to tabs, tab groups, sessions, storage, alarms,
 
 ## Contact
 
-Open an issue at https://github.com/bbright20/tabstead-feedback/issues.
+Tabstead is made by PaperFork Development. Open an issue at https://github.com/bbright20/tabstead-feedback/issues.
